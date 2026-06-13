@@ -122,6 +122,16 @@ This indicates that Naive Bayes is more effective than Logistic Regression for t
 
 ---
 
+## Project Results
+
+### Accuracy Comparison
+
+![Accuracy Graph](screenshots/accuracy_graph.png)
+
+### Program Output
+
+![Program Output](screenshots/Output.png)
+
 ## How to Run
 
 Install required packages:
